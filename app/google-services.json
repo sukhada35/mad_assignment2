@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "712697835197",
+    "firebase_url": "https://sukhadaassignment2-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sukhadaassignment2",
+    "storage_bucket": "sukhadaassignment2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:712697835197:android:9985d3bfbfb7ed4f08d1d4",
+        "android_client_info": {
+          "package_name": "com.c035.sukhada_assignment2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsV2XZctqMxjlR42nGkJU7purLh_F0QBM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
